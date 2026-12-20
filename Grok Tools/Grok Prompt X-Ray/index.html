@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grok Prompt X-Ray</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><nav>
+<div class="brand"><svg viewBox="0 0 36 36"><path d="M3 12V6Q3 3 6 3H12M24 3H30Q33 3 33 6V12M33 24V30Q33 33 30 33H24M12 33H6Q3 33 3 30V24" stroke-width="2.5"/><path stroke="white" stroke-width="3" d="M11 10L25 26M25 10L11 26"/><path d="M1 18H35" stroke-width="2.5"/></svg><div>Grok Prompt <span>X-Ray</span></div></div>
+<div class="row"><button id="demo"><i class="dot"></i><span data-t="demo"></span></button><div class="group"><button id="en" lang="en">EN</button><button id="ru" lang="ru">RU</button></div></div>
+</nav></header>
+<main>
+<section class="panel settings">
+<div><label for="key" class="label"><i data-icon="key"></i><span data-t="key"></span><i data-icon="info" data-tip="privacy" tabindex="0"></i></label><label class="remember" data-tip="privacy"><input type="checkbox" id="remember"><span data-t="remember"></span></label>
+<div class="field"><input id="key" type="password" autocomplete="off" spellcheck="false"><button class="icon" id="eye"></button></div></div>
+</section>
+<div id="note" role="status" hidden></div>
+<div class="workspace">
+<section class="panel editor">
+<div class="title"><h2><i data-icon="terminal"></i><span data-t="editor"></span></h2><button class="icon" id="clear" data-tip="clear"><i data-icon="trash"></i></button></div>
+<div class="inputs">
+<label class="label" for="system"><span data-t="system"></span><small id="sysCount"></small></label>
+<textarea id="system" spellcheck="false"></textarea>
+<label class="label" for="user"><span data-t="user"></span><small id="userCount"></small></label>
+<textarea id="user" spellcheck="false"></textarea>
+<button id="run"></button>
+</div></section>
+<section class="panel analysis">
+<div class="title"><h2><i data-icon="pulse"></i><span data-t="compare"></span></h2>
+<div class="actions"><label for="toggle" data-t="diff"></label><button id="toggle" role="switch" data-tip="diff"></button><select id="unit" data-tip="unit"><option data-t="words" value="word"></option><option data-t="sentences" value="sentence"></option></select></div></div>
+<div class="columns"></div>
+</section></div>
+<section class="panel optimizer">
+<svg id="wave" viewBox="0 0 500 120" preserveAspectRatio="none"></svg>
+<div class="row"><h2><i data-icon="spark"></i><span data-t="optimizer"></span></h2><div id="saving"><span class="badge" id="badge"></span><div class="track"><div id="bar"></div></div></div><button id="apply"><i data-icon="repeat"></i><span data-t="apply"></span></button></div>
+<div class="suggestion"><div id="suggest" aria-live="polite"></div><button class="icon" id="copyOpt" data-tip="copy"><i data-icon="copy"></i></button></div>
+</section></main>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

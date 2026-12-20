@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grok Repo Packer</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><nav><h1><svg viewBox="0 0 24 24"><path d="M2 7l10-5 10 5v10l-10 5-10-5zM2 7l10 5 10-5M12 12v10M7 5l10 5"/></svg> Grok Repo Packer</h1><div class="lang"><button id="en">EN</button><button id="ru">RU</button></div></nav></header>
+<main>
+<section id="drop" class="panel row">
+<div class="tools"><div class="folder"><svg viewBox="0 0 24 24"><path d="M2 19V5a1 1 0 0 1 1-1h6l3 3h9a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1zM8 14h8m-4-4v8"/></svg></div>
+<div><h2 data-t="drop"></h2><p class="muted" data-t="hint"></p></div></div>
+<div class="tools"><button id="demo" data-t="demo"></button><button class="primary" id="browse" data-t="browse"></button></div>
+<input type="file" webkitdirectory multiple id="files" hidden></section>
+<div class="grid">
+<section class="panel"><div class="row head"><h2 data-t="tree"></h2><span class="tag" id="count"></span></div>
+<div class="row pad"><label><input id="all" type="checkbox"><span data-t="all"></span></label><small id="ignored"></small></div>
+<div id="tree"></div></section>
+<section class="panel preview"><div class="row head"><h2 data-t="preview"></h2><div class="tools"><button id="txt">↓ .txt</button><button id="md">↓ .md</button><button class="primary" id="copy" data-t="copy"></button></div></div>
+<textarea readonly spellcheck="false" id="output" data-placeholder="empty" data-tip="preview"></textarea>
+<div class="stats pad"><div><span data-t="chars"></span><b id="chars"></b></div><div><span data-t="lines"></span><b id="lines"></b></div><div><span data-t="tokens"></span><b id="tokens"></b></div></div>
+<div class="pad meter"><div class="row"><label for="limit" data-t="context"></label><div class="tools"><span id="percent"></span><select id="limit"><option>8192</option><option>32000</option><option selected>128000</option><option>256000</option><option>1000000</option></select></div></div><progress id="progress" max="100"></progress></div>
+</section></div>
+<div class="row"><span class="status" data-t="local"></span><span class="muted" data-t="review"></span></div>
+
+</main><div role="status" id="toast" hidden></div>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
